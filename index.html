@@ -11,10 +11,10 @@
         iframe {
           max-width: 100%;
           }
-
       body {
+      margin: 0;
       background-image:url("blancobeige.jpeg");
-      background-size: 100% 100%;
+      background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
       background-attachment: fixed;
@@ -98,6 +98,26 @@
         object-fit: cover;
         display: block;
       }
+      @media (max-width: 600px){
+        body {
+        font-size: 15px;
+        padding: 0 10px;
+        background-attachment: scroll;
+         }
+        .encabezado, .pie-pagina {
+          width: 100%;
+          max-width: 100%;
+          margin: 10px auto;
+          padding: 15px 12px;
+          }
+        .encabezado h1 {
+          font-size: 22px;
+          }
+        img, iframe {
+          max-width: 100%;
+          height: 85px;
+          }
+        }
     </style>
 </head>
 <body>
