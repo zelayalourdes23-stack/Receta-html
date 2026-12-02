@@ -98,8 +98,33 @@
         object-fit: cover;
         display: block;
       }
-      
+      .btn-accion {
+        background-color: saddlebrown;
+        color:#ffffff;
+        border: none;
+        padding: 10px 16px;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+        margin-top: 8px;
+      }
+      body.modo-inclusivo {
+        background-image: none !important;
+        color:#121212 !important;
+        color:#f5f5f5 !important;
+      }
+      body.modo-inclusivo .encabezado, body.modo-inclusivo .pie-pagina, body.navegador {
+        background-color:#1e1e1e !important;
+        color: #ffffff !important;
+        border: 1px solid #f5f5f5;
+      }
+      body.modo-inclusivo h1, body.modo-inclusivo h2, body.modo-inclusivo h3, body.modo-inclusivo a {
+        color: #ffe082 !important;
+      }
     </style>
+    <script>
+       alert:("¡Bienvenidos!");
+    </script>
 </head>
 <body>
   <header class="encabezado">
@@ -108,6 +133,7 @@
   </div>
   
   <h1>Fideos con salsa</h1>
+  <button type="button" class="btn-accion" onclick="modoInclusivo()">Modo Oscuro</button>
   <div class="redes">
     <a href="https://wa.me/" target="_blank">WhatsApp
       <img src="ICONWSP.jpeg" alt="WhatsApp" class="icono-red">
@@ -190,7 +216,15 @@
     </a>
       </a>
     </div>
+    <button type="button" class="btn-accion" onclick="datosCreador()">Datos del creador</button>
   </footer>
  </ol>
+ <script>
+  function modoInclusivo(){
+    document.body.classList.toggle("modo-inclusivo");
+  }
+  function datoscreador(){
+  </script>
+  alert ("Creadora: Zelaya Lourdes\nReceta: Fideos con Salsa");
 </body>
 </html>
