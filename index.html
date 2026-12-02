@@ -3,21 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>fideos con salsa bolognesa</title>
+    <title>Fideos con salsa bolognesa</title>
     <style>
       body {
-      background-image:url("fondo-hechopormi.jpeg");
+      background-image:url("blancobeige.jpeg");
       background-size: 100% 100%;
       background-position: center;
       background-repeat: no-repeat;
       background-attachment: fixed;
+
+      .navegador {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 10px 14px;
+        background-color: rgba(255, 255, 255, 0.14);
+        border-radius: 8px;
+        }
 
       color:black;
       font-size: 18px;
       text-align: left;
       }
       h1, h2, h3  {
-        color:darkred;
+        color:saddlebrown;
         text-decoration: underline;
       } 
       img {
@@ -39,58 +49,61 @@
         flex-wrap: wrap;
       }
       .redes a {
-        color:darkred;
+        color:saddlebrown;
         text-decoration: none;
         font-weight:bold;
         background-color: rgba(255, 255, 255, 0.85);
-        border: 2px solid darkred;
+        border: 2px solid saddlebrown;
         padding: 5px 10px;
         border-radius: 6px;
         display: inline-flex;
         flex-direction: column;
         align-items: center;
         gap: 4px;
-        color: darkred;
+        color: saddlebrown;
         text-decoration: none;
         font-weight: bold;
         font-size: 13px;
       }
       .redes a:hover {
-        background-color: darkred;
+        background-color: saddlebrown;
         color: white;
       }
       .redes img.icono-red {
-        width: 24px;
-        height: 24px;
-        object-fit: contain;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        object-fit: cover;
         display: block;
       }
       .img-logo {
         width:70px;
-        height: auto;
-        border-radius: 8px;
+        height: 70px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
       }
     </style>
 </head>
 <body>
   <header class="encabezado">
     <div class="logo">
-    <img src="logoo.jpeg" alt="Logo de la receta" class="img-logo">
+    <img src="logocheff.jpeg" alt="Logo de la receta" class="img-logo">
   </div>
   
   <h1>Fideos con salsa</h1>
   <div class="redes">
     <a href="https://wa.me/" target="_blank">WhatsApp
-      <img src="icon-wsp.jpeg" alt="WhatsApp" class="icono-red">
+      <img src="ICONWSP.jpeg" alt="WhatsApp" class="icono-red">
     </a>
     <a href="https://www.facebook.com/" target="_blank">Facebook
-      <img src="icon-fb.jpeg" alt="Facebook" class="icono-red">
+      <img src="ICONFB.jpeg" alt="Facebook" class="icono-red">
     </a>
     <a href="https://www.instagram.com/" target="_blank">Instagram
-      <img src="icon-ig.jpeg" alt="Instagram" class="icono-red">
+      <img src="ICONIG.jpeg" alt="Instagram" class="icono-red">
     </a>
     <a href="https://www.youtube.com/" target="_blank">Youtube
-      <img src="icon-yt.jpeg" alt="Youtube" class="icono-red">
+      <img src="ICONYT.jpeg" alt="Youtube" class="icono-red">
     </a>
   </div>
   </header>
@@ -151,10 +164,10 @@
   <footer>
     <div class="redes">
       <a href="https://wa.me/5491159229230" target="_blank" rel="noopener noreferrer" aria-lebel="WhatsApp">
-        <img src="icon-wsp.jpeg" alt="WhatsApp" class="icono-red">
+        <img src="ICONWSP.jpeg" alt="WhatsApp" class="icono-red">
       </a>
       <a href="https://www.instagram.com/zzelaya.l/" target="_blank" rel="noopener noreferrer" aria-lebel="Instagram">
-        <img src="icon-ig.jpeg" alt="Instagram" class="icono-red">
+        <img src="ICONIG.jpeg" alt="Instagram" class="icono-red">
       </a>
     </div>
   </footer>
