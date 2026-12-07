@@ -97,6 +97,11 @@
         border-radius: 50%;
         object-fit: cover;
         display: block;
+        cursor: pointer;
+        transition: transform 0.35s ease;
+      }
+      .img-logo.mover-logo {
+        transform: scalex(-1);
       }
       .btn-accion {
         background-color: rgb(163, 145, 127);
@@ -176,13 +181,13 @@
 }
     </style>
     <script>
-       alert("¡Bienvenidos!");
+       alert("¡Bienvenidos! Esta es la pagina mas pro sixseven de fideos");
     </script>
 </head>
 <body>
   <header class="encabezado">
     <div class="logo">
-    <img src="logocheff.jpeg" alt="Logo de la receta" class="img-logo">
+    <img src="logocheff.jpeg" alt="Logo de la receta" class="img-logo" onclick="this.classList.toggle('mover-logo')">
   </div>
   
   <h1>Fideos con salsa</h1>
