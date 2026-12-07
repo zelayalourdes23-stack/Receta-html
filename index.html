@@ -128,13 +128,61 @@
         color: #ffffff;
         color: #ffffff !important;
       }
+      .grilla-recetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 25px 15px;
+}
+
+.tarjeta-receta {
+  background-color: #2f2f2f;
+  color: #f5f5f5;
+  width: 220px;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.tarjeta-receta img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.tarjeta-receta h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.tarjeta-receta p {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.tarjeta-receta a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+body.modo-inclusivo .tarjeta-receta {
+  background-color: #751414;
+  color: #b8b8b8;
+}
       @media (max-width: 768px) {
   body {
     padding: 10px;
     font-size: 14px;
     text-align: left;
   }
-
+  .tarjeta-receta {
+   width: 100%;
+   max-width: 320px;
+  }
   .encabezado,
   .pie-pagina,
   .navegador {
@@ -257,7 +305,7 @@
   <li><a href="https://cookpad.com/ar/buscar/salsa%20para%20%C3%B1oquis" target="_blank" rel="noopener noreferrer">Ñoquis con salsa</a></li>
   <li><a href="https://cookpad.com/ar/recetas/14760483" target="_blank" rel="noopener noreferrer">Tallarines con salsa</a></li>
   <li><a href="https://cookpad.com/ar/recetas/745283" target="_blank" rel="noopener noreferrer">Ravioles con salsa</a></li>
-  <li><a href="https://cookpad.com/ar/buscar/lasagna%20con%20salsa%20bolognesa" target="_blank" rel="noopener noreferrer">Lasagna con salsa</a></li>
+  <li><a href="https://cookpad.com/ar/buscar/lasagna%20con%20salsa%20bolognesa" target="_blank" rel="noopener noreferrer">Lasaña con salsa</a></li>
  </ul>
  <ol>
   <li> Informacion de contacto: </li>
@@ -285,5 +333,36 @@
     alert ("Creadora de la pagina: Zelaya Lourdes\nReceta: Fideos con Salsa");
   }
   </script>
+
+  <div class="grilla-recetas">
+  <article class="tarjeta-receta">
+    <img src="ñoquis.jpg" alt="Ñoquis con tuco y carne.">
+    <h3>Ñoquis con tuco Clasicos.</h3>
+    <p>La receta tradicional con salsa casera..</p>
+    <a href="https://cookpad.com/ar/buscar/salsa%20para%20%C3%B1oquis">Ver receta →</a>
+  </article>
+
+  <article class="tarjeta-receta">
+    <img src="tallarines.jpg" alt="Tallarines con tuco y carne.">
+    <h3>Con Carne o Albóndigas</h3>
+    <p>Sumándole carne o albóndigas cocidas lento en la salsa.</p>
+    <a href="#https://cookpad.com/ar/recetas/14760483">Ver receta →</a>
+  </article>
+
+  <article class="tarjeta-receta">
+    <img src="ravioles.jpg" alt="Ravioles con tuco.">
+    <h3>Ravioles con tuco.</h3>
+    <p>Terminados con buen queso rallado por encima.</p>
+    <a href="https://cookpad.com/ar/recetas/745283">Ver receta →</a>
+  </article>
+
+  <article class="tarjeta-receta">
+    <img src="lasaña.jpg" alt="Lasaña.">
+    <h3>Lasaña con queso.</h3>
+    <p>Terminada con buen queso por encima.</p>
+    <a href="https://cookpad.com/ar/buscar/lasagna%20con%20salsa%20bolognesa">Ver receta →</a>
+  </article>
+
+</div>
 </body>
 </html>
